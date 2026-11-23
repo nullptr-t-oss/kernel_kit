@@ -30,3 +30,82 @@ VENDOR_DLKM_FEC_NUM_ROOTS="2"
 
 # warning: update this to 1 or remove this entirely if ever updating the prebuilt binaries for this specific device or globally
 AVBTOOL_GENERATES_FEC_BY_DEFAULT=0
+
+
+function salami_dtb_merge() {
+  local base_dtb_dir="${DTB_STAGING}/vendor/qcom"
+  local dtb_overlay_dir="${base_dtb_dir}/proprietary"
+  local temp_dir; temp_dir=$(mktemp -d)
+
+  local crow=(
+    audio-devicetree/crow-audio.dtbo
+    bt-devicetree/crow-bt.dtbo
+    wlan-devicetree/crow-cnss.dtbo
+    graphics-devicetree/gpu/crow-gpu.dtbo
+    data-devicetree/crow-ipa.dtbo
+    display-devicetree/display/crow-sde.dtbo
+    video-devicetree/crow-vidc.dtbo
+  )
+
+  local kalama=(
+    audio-devicetree/kalama-audio.dtbo
+    bt-devicetree/kalama-bt.dtbo
+    camera-devicetree/kalama-camera.dtbo
+    wlan-devicetree/kalama-cnss.dtbo
+    graphics-devicetree/gpu/kalama-gpu.dtbo
+    data-devicetree/kalama-ipa.dtbo
+    display-devicetree/display/kalama-sde.dtbo
+    video-devicetree/kalama-vidc.dtbo
+    mm-devicetree/hw_fence/kalama-hw-fence.dtbo
+    mmrm-devicetree/kalama-mmrm.dtbo
+    mmrm-devicetree/kalama-mmrm-test.dtbo
+  )
+
+  local kalama_v2=(
+    audio-devicetree/kalama-audio.dtbo
+    bt-devicetree/kalama-bt.dtbo
+    camera-devicetree/kalama-camera.dtbo
+    wlan-devicetree/kalama-cnss.dtbo
+    graphics-devicetree/gpu/kalama-v2-gpu.dtbo
+    data-devicetree/kalama-ipa.dtbo
+    video-devicetree/kalama-vidc-v2.dtbo
+    mmrm-devicetree/kalama-mmrm-v2.dtbo
+    mmrm-devicetree/kalama-mmrm-test-v2.dtbo
+  )
+
+  local kalamap=(
+    audio-devicetree/kalama-audio.dtbo
+    bt-devicetree/kalama-bt.dtbo
+    camera-devicetree/kalama-camera.dtbo
+    wlan-devicetree/kalama-cnss.dtbo
+    graphics-devicetree/gpu/kalama-gpu.dtbo
+    display-devicetree/display/kalama-sde.dtbo
+    video-devicetree/kalama-vidc.dtbo
+    mmrm-devicetree/kalama-mmrm.dtbo
+    mmrm-devicetree/kalama-mmrm-test.dtbo
+  )
+
+  local kalamap_v2=(
+    audio-devicetree/kalama-audio.dtbo
+    bt-devicetree/kalama-bt.dtbo
+    camera-devicetree/kalama-camera.dtbo
+    wlan-devicetree/kalama-cnss.dtbo
+    graphics-devicetree/gpu/kalama-v2-gpu.dtbo
+    video-devicetree/kalama-vidc-v2.dtbo
+    mmrm-devicetree/kalama-mmrm-v2.dtbo
+    mmrm-devicetree/kalama-mmrm-test-v2.dtbo
+  )
+
+  # "${arr[@]/#/${dtb_overlay_dir}/}" = every element prefixed with ${dtb_overlay_dir}/
+  fdtoverlay -i "${base_dtb_dir}/crow.dtb"       -o "${temp_dir}/crow.dtb"       "${crow[@]/#/${dtb_overlay_dir}/}"
+  fdtoverlay -i "${base_dtb_dir}/kalama.dtb"     -o "${temp_dir}/kalama.dtb"     "${kalama[@]/#/${dtb_overlay_dir}/}"
+  fdtoverlay -i "${base_dtb_dir}/kalama-v2.dtb"  -o "${temp_dir}/kalama-v2.dtb"  "${kalama_v2[@]/#/${dtb_overlay_dir}/}"
+  fdtoverlay -i "${base_dtb_dir}/kalamap.dtb"    -o "${temp_dir}/kalamap.dtb"    "${kalamap[@]/#/${dtb_overlay_dir}/}"
+  fdtoverlay -i "${base_dtb_dir}/kalamap-v2.dtb" -o "${temp_dir}/kalamap-v2.dtb" "${kalamap_v2[@]/#/${dtb_overlay_dir}/}"
+
+  # stock's order
+  cat "${temp_dir}"/{crow,kalama-v2,kalama,kalamap-v2,kalamap}.dtb > "${DIST_DIR}/dtb.img"
+  rm -rf "${temp_dir}"
+}
+
+DTB_MERGE_CMDS="salami_dtb_merge"
