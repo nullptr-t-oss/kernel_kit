@@ -108,4 +108,4 @@ function salami_dtb_merge() {
   rm -rf "${temp_dir}"
 }
 
-DTB_MERGE_CMDS="salami_dtb_merge"
+# DTB_MERGE_CMDS="salami_dtb_merge"
