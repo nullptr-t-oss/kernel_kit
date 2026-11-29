@@ -71,7 +71,6 @@ fpc1020_platform_tee.ko
 msm-poweroff.ko
 qcom-dload-mode.ko
 qcom-cpufreq-hw.ko
-cpumaxfreq.ko
 sdhci-msm-scaling.ko
 sdhci-msm.ko
 cqhci.ko
@@ -98,13 +97,9 @@ qnoc-blair.ko
 qnoc-holi.ko
 qnoc-qos-rpm.ko
 icc-debug.ko
-mi_memory.ko
 kshrink_slabd.ko
 mi_memqr.ko
 slimbus.ko
 qrtr.ko
 qrtr-smd.ko
-wifi_ant_check.ko
 bootinfo.ko
-swinfo.ko
-wifi_ant_check.ko
