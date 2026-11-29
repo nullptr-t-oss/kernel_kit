@@ -40,6 +40,7 @@ EXT_MODULES=(
     ../vendor/qcom/opensource/dsp-kernel
     ../vendor/qcom/opensource/graphics-kernel
     ../vendor/qcom/opensource/touch-drivers
+    ../vendor/qcom/opensource/fingerprint
     ../vendor/qcom/opensource/datarmnet-ext/mem
     ../vendor/qcom/opensource/dataipa/drivers/platform/msm
     ../vendor/qcom/opensource/datarmnet/core
