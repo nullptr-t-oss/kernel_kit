@@ -148,7 +148,6 @@ stm_ftrace.ko
 snd-usb-audio-qmi.ko
 cfg80211.ko
 mac80211.ko
-sla.ko
 qca_cld3_wlan.ko
 wlan_firmware_service.ko
 cnss_nl.ko
@@ -278,7 +277,6 @@ rmnet_wlan.ko
 msm_drm.ko
 frpc-adsprpc.ko
 cdsp-loader.ko
-hardwareinfo.ko
 msm-mmrm.ko
 mmrm_test_module.ko
 nxp-nci.ko
@@ -297,4 +295,3 @@ xiaomi_tp.ko
 msm_video.ko
 camera.ko
 msm_kgsl.ko
-binder_gki.ko
