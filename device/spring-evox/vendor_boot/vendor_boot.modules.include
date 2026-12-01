@@ -1,5 +1,3 @@
-rfkill.ko
-libarc4.ko
 sched-walt.ko
 qcom_ipc_logging.ko
 zsmalloc.ko

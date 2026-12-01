@@ -1,5 +1,7 @@
 # build.config for spring, all avbtool data provided here are extract using : avbtool info_image --image ${image}
 
+BOOT_OS_VERSION="17.0.0"
+
 BOOT_AVBTOOL_PROPS=" \
 com.android.build.boot.os_version:17 \
 com.android.build.boot.fingerprint:Redmi/infinity_spring/spring:17/CP2A.260605.016/eng.androi:userdebug/release-keys \
