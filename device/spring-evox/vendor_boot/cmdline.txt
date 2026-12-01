@@ -1,1 +1,1 @@
-log_buf_len=2M msm_rtb.filter=0x237 iptable_raw.raw_before_defrag=1 ip6table_raw.raw_before_defrag=1 swinfo.fingerprint= mtdoops.fingerprint= bootconfig
+log_buf_len=2M msm_rtb.filter=0x237 iptable_raw.raw_before_defrag=1 ip6table_raw.raw_before_defrag=1 sysctl.kernel.firmware_config.force_sysfs_fallback=1 swinfo.fingerprint= mtdoops.fingerprint= bootconfig
