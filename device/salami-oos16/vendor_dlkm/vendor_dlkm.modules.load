@@ -254,6 +254,7 @@ coresight-dummy.ko
 coresight-remote-etm.ko
 coresight-tgu.ko
 coresight-hwevent.ko
+coresight-etm4x.ko
 stm_core.ko
 stm_p_basic.ko
 stm_p_ost.ko

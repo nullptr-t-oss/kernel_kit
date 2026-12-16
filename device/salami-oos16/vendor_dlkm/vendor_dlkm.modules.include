@@ -37,6 +37,7 @@ coresight-tgu.ko
 coresight-tmc.ko
 coresight-tpda.ko
 coresight-tpdm.ko
+coresight-etm4x.ko
 cpu_voltage_cooling.ko
 cpufreq_stats_scmi.ko
 cpufreq_stats_vendor.ko
