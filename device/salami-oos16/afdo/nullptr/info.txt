@@ -1,2 +1,5 @@
-captured on dec 17
+captured on dec 18
 cold start + ui scrolling
+additional notes:
+    function coverage : 8,266 (poisoned [previous]) → 8,753 (clean [curr]) (+487, +5.9%)
+    hot-set conc      : 2,437 / 8,753 (27.84%) hot (max >= 7,233), 99.22% of total counts (95.44B / 96.19B)
