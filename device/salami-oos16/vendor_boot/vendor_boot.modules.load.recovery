@@ -427,7 +427,6 @@ oplus_wifismartantenna.ko
 oplus_connectivity_sla.ko
 oplus_stability_helper.ko
 oplus_patch.ko
-oplus_secure_common.ko
 hdcp_qseecom_dlkm.ko
 smcinvoke_dlkm.ko
 msm_drm.ko
