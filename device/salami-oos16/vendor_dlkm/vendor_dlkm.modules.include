@@ -155,13 +155,10 @@ oplus_bsp_ir_core.ko
 oplus_bsp_ist_down.ko
 oplus_bsp_ist_up.ko
 oplus_bsp_kookong_ir_spi.ko
-oplus_bsp_kshrink_lruvecd.ko
 oplus_bsp_kshrink_slabd.ko
 oplus_bsp_kswapd_opt.ko
-oplus_bsp_look_around.ko
 oplus_bsp_mm_ezreclaimd.ko
 oplus_bsp_mglru_opt.ko
-oplus_bsp_mapped_protect.ko
 oplus_bsp_memleak_detect.ko
 oplus_bsp_midas.ko
 oplus_bsp_mxm_down.ko

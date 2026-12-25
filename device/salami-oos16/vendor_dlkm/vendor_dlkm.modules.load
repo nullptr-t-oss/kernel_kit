@@ -14,10 +14,7 @@ crypto_zstdn.ko
 oplus_bsp_kshrink_slabd.ko
 oplus_bsp_pcppages_opt.ko
 oplus_bsp_abort_mm_opt.ko
-oplus_bsp_kshrink_lruvecd.ko
-oplus_bsp_mapped_protect.ko
 oplus_bsp_sigkill_diagnosis.ko
-oplus_bsp_look_around.ko
 oplus_bsp_mm_ezreclaimd.ko
 oplus_bsp_mglru_opt.ko
 msm_show_resume_irq.ko
